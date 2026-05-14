@@ -1,6 +1,10 @@
-# CGMMD
+# One-shot Conditional Sampling: MMD meets Nearest Neighbors
 
-Code for conditional generative modeling experiments using MMD-based training.
+[![Paper](https://img.shields.io/badge/arXiv-2510.11853-b31b1b.svg)](https://arxiv.org/abs/2510.11853)
+[![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
+This repository contains the experimental code for the paper **[*One-shot Conditional Sampling: MMD meets Nearest Neighbors*](https://arxiv.org/abs/2510.11853)**.
 
 ## Structure
 
@@ -17,7 +21,7 @@ Code for conditional generative modeling experiments using MMD-based training.
 └── Ablation/                     # Ablation studies
 ```
 
-## Requirements
+## Core Requirements
 
 ```
 torch
@@ -28,8 +32,7 @@ matplotlib
 tqdm
 torch-ema
 ```
-
-Some experiment directories contain their own `requirements.txt`.
+Additional requirements and dependencies are specified within each folder/notebook. Some experiment directories contain their own `requirements.txt`.
 
 ## Usage
 
