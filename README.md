@@ -1,10 +1,10 @@
 # One-shot Conditional Sampling: MMD meets Nearest Neighbors
 
-[![Paper](https://img.shields.io/badge/arXiv-2510.11853-b31b1b.svg)](https://arxiv.org/abs/2510.11853)
+[![Paper](https://img.shields.io/badge/arXiv-2510.11853-b31b1b.svg)](https://arxiv.org/abs/2509.25507)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-This repository contains the experimental code for the paper **[*One-shot Conditional Sampling: MMD meets Nearest Neighbors*](https://arxiv.org/abs/2510.11853)**.
+This repository contains the experimental code for the paper **[*One-shot Conditional Sampling: MMD meets Nearest Neighbors*](https://arxiv.org/abs/2509.25507)**.
 
 ## Structure
 
